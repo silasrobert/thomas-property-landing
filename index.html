@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Thomas Property — find your next home. Browse featured listings, book viewings, and connect with a trusted local real estate team." />
+  <title>Thomas Property | Find Your Next Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">TP</span>
+        <span class="brand-name">Thomas Property</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#listings">Listings</a></li>
+        <li><a href="#features">Why Us</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Trusted local real estate</p>
+          <h1>Find a place you'll be proud to call home.</h1>
+          <p class="lede">Thomas Property helps buyers and renters discover exceptional homes with honest guidance from start to close.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Book a viewing</a>
+            <a href="#listings" class="btn btn-ghost">Browse listings</a>
+          </div>
+
+          <form class="search-bar" aria-label="Property search" onsubmit="return false;">
+            <label class="sr-only" for="search-location">Location</label>
+            <input id="search-location" type="text" placeholder="City or neighborhood" />
+            <label class="sr-only" for="search-type">Property type</label>
+            <select id="search-type">
+              <option value="">Any type</option>
+              <option>House</option>
+              <option>Apartment</option>
+              <option>Condo</option>
+            </select>
+            <button type="submit" class="btn btn-primary">Search</button>
+          </form>
+        </div>
+        <div class="hero-stats" aria-label="Company highlights">
+          <div class="stat"><span class="stat-num">450+</span><span class="stat-label">Homes sold</span></div>
+          <div class="stat"><span class="stat-num">4.9★</span><span class="stat-label">Client rating</span></div>
+          <div class="stat"><span class="stat-num">12 yrs</span><span class="stat-label">Local expertise</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Listings -->
+    <section class="section" id="listings">
+      <div class="container">
+        <header class="section-head">
+          <h2>Featured listings</h2>
+          <p>A handpicked selection of homes currently on the market.</p>
+        </header>
+        <div class="cards" id="listing-grid"><!-- populated by js/app.js --></div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section section-alt" id="features">
+      <div class="container">
+        <header class="section-head">
+          <h2>Why choose Thomas Property</h2>
+          <p>A calmer, clearer way to buy and rent.</p>
+        </header>
+        <div class="features">
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">🔑</div>
+            <h3>Handpicked homes</h3>
+            <p>Every listing is vetted for quality, so you only tour places worth your time.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">🤝</div>
+            <h3>Honest guidance</h3>
+            <p>No pressure, no jargon — just clear advice from agents who know the area.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">⚡</div>
+            <h3>Fast, simple process</h3>
+            <p>From first viewing to signed contract, we keep every step moving.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="about-copy">
+          <h2>About Thomas Property</h2>
+          <p>We're a local, family-run real estate team dedicated to helping people find homes they love. For over a decade we've paired deep neighborhood knowledge with straightforward service.</p>
+          <p>Whether you're buying your first place or your forever home, we're with you at every step.</p>
+          <a href="#contact" class="btn btn-primary">Talk to our team</a>
+        </div>
+        <div class="about-media" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact">
+        <div class="contact-copy">
+          <h2>Book a viewing</h2>
+          <p>Tell us what you're looking for and we'll be in touch within one business day.</p>
+          <ul class="contact-details">
+            <li>📍 123 Market Street, Springfield</li>
+            <li>✉️ <a href="mailto:hello@thomasproperty.example">hello@thomasproperty.example</a></li>
+            <li>📞 <a href="tel:+15550100">(555) 010-0100</a></li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required />
+            <span class="error" data-error-for="name"></span>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+            <span class="error" data-error-for="email"></span>
+          </div>
+          <div class="field">
+            <label for="message">What are you looking for?</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <span class="error" data-error-for="message"></span>
+          </div>
+          <button type="submit" class="btn btn-primary">Send enquiry</button>
+          <p class="form-success" id="form-success" role="status" hidden>Thanks! We'll be in touch soon.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="brand">
+        <span class="brand-mark" aria-hidden="true">TP</span>
+        <span class="brand-name">Thomas Property</span>
+      </span>
+      <p>&copy; <span id="year"></span> Thomas Property. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

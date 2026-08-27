@@ -1,0 +1,10 @@
+{
+  "name": "thomas-property-landing",
+  "version": "1.0.0",
+  "description": "Landing page for Thomas Property real estate.",
+  "scripts": {
+    "test": "node test/validate.test.js",
+    "start": "python3 -m http.server 8080"
+  },
+  "license": "MIT"
+}
